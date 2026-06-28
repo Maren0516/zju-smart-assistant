@@ -1,0 +1,18 @@
+# Python 3.10+ 兼容；不锁死次版本号以兼容最新解释器。
+fastapi>=0.111,<1.0
+uvicorn[standard]>=0.30,<1.0
+pydantic>=2.7,<3.0
+pydantic-settings>=2.3,<3.0
+python-multipart>=0.0.9
+httpx>=0.27,<1.0
+PyYAML>=6.0
+python-jose[cryptography]>=3.3
+passlib[bcrypt]>=1.7
+loguru>=0.7
+# 以下可选依赖本项目未直接 import,先注释掉避免与 Python 3.14 兼容问题
+# redis>=5.0
+# qdrant-client>=1.9
+# numpy>=2.0
+# scikit-learn>=1.5
+# tiktoken>=0.7
+# tenacity>=8.3

@@ -1,0 +1,127 @@
+/* 全局样式：清新蓝白主题，仿 Ant Design Pro 风。 */
+:root {
+  --primary: #3b6cf6;
+  --primary-light: #e6efff;
+  --primary-dark: #1f3fbe;
+  --bg: #f4f6fb;
+  --bg-elev: #ffffff;
+  --text: #1c2434;
+  --text-secondary: #5b6478;
+  --border: #e3e7f1;
+  --success: #19c37d;
+  --warning: #f5a623;
+  --error: #f1554c;
+  --code-bg: #f5f7fb;
+}
+
+* {
+  box-sizing: border-box;
+}
+html, body, #root {
+  height: 100%;
+  margin: 0;
+}
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  font-size: 14px;
+  line-height: 1.6;
+}
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+a { color: var(--primary); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+/* 通用按钮 */
+.btn {
+  background: var(--primary);
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: opacity .15s;
+}
+.btn:hover { opacity: 0.92; }
+.btn:disabled { opacity: 0.5; cursor: not-allowed; }
+.btn.ghost {
+  background: transparent;
+  color: var(--primary);
+  border: 1px solid var(--primary);
+}
+.btn.subtle {
+  background: var(--primary-light);
+  color: var(--primary-dark);
+}
+
+/* 卡片 */
+.card {
+  background: var(--bg-elev);
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  padding: 16px;
+}
+
+/* Markdown 渲染区 */
+.md p { margin: 6px 0; }
+.md ul, .md ol { padding-left: 22px; }
+.md code {
+  background: var(--code-bg);
+  padding: 2px 6px;
+  border-radius: 4px;
+  font-size: 12.5px;
+}
+.md pre {
+  background: var(--code-bg);
+  padding: 10px;
+  border-radius: 6px;
+  overflow-x: auto;
+}
+.md strong { color: var(--text); font-weight: 600; }
+.md a { color: var(--primary); }
+
+/* ============ Excel 风格表格 ============ */
+.md table {
+  border-collapse: collapse;
+  margin: 12px 0;
+  width: auto;
+  max-width: 100%;
+  font-size: 13px;
+  background: #fff;
+  border-radius: 6px;
+  overflow: hidden;
+  box-shadow: 0 0 0 1px var(--border), 0 2px 6px rgba(28, 36, 52, 0.06);
+  font-variant-numeric: tabular-nums;
+}
+.md thead {
+  background: linear-gradient(180deg, #f5f7fb 0%, #eaeef6 100%);
+}
+.md th {
+  padding: 9px 14px;
+  text-align: left;
+  font-weight: 600;
+  color: #1c2434;
+  border-bottom: 2px solid #c5cee0;
+  border-right: 1px solid #e3e7f1;
+  white-space: nowrap;
+  font-size: 12.5px;
+  letter-spacing: 0.2px;
+}
+.md th:last-child { border-right: none; }
+.md td {
+  padding: 8px 14px;
+  border-bottom: 1px solid #eef0f6;
+  border-right: 1px solid #f0f2f8;
+  color: var(--text);
+}
+.md td:last-child { border-right: none; }
+.md tbody tr:last-child td { border-bottom: none; }
+.md tbody tr:nth-child(even) td { background: #fafbfd; }
+.md tbody tr:hover td { background: #eef4ff; }
+.md td:first-child { font-weight: 500; }
+
+/* 数字列右对齐（react-markdown 不识别 colgroup，这里用 CSS 启发式不强求） */
+.md table { line-height: 1.5; }

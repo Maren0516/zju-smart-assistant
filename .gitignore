@@ -1,0 +1,91 @@
+# ============ Python ============
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Virtual env
+.venv/
+venv/
+env/
+ENV/
+
+# Local secrets / config
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+
+# Runtime logs / pid
+*.log
+*.out
+*.err
+logs/
+.pid
+uvicorn.out
+uvicorn.err
+
+# IDE / OS
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Claude / agent metadata (per-user)
+/.claude/
+**/.claude/
+.claude/**
+
+# ============ Node / Vite / React / TS ============
+node_modules/
+**/node_modules/
+dist/
+**/dist/
+dist-ssr/
+*.local
+**/*.local
+.vite/
+
+# TypeScript build cache
+*.tsbuildinfo
+**/*.tsbuildinfo
+
+# Vite auto-generated declarations
+vite.config.d.ts
+vite.config.js
+**/vite.config.d.ts
+**/vite.config.js
+
+# Coverage
+coverage/
+.nyc_output/
+
+# npm / yarn / pnpm
+.npm/
+.yarn/
+.pnpm-store/
+*.tgz
+
+# ============ Project specific ============
+# Backend debug scripts (kept locally only)
+backend/check_no_dup.py
+backend/debug_dup.py
+backend/debug_dup_real.py
+backend/debug_dup_stream.py
+backend/debug_dup_stream_v2.py
+backend/dump_raw_sse.py
+backend/test_dedup.py
+
+# OS editor backup
+*~
+*.bak
